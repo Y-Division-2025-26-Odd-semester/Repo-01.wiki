@@ -1,59 +1,50 @@
 7.1  MOTOR SIZING CALCULATIONS
-### X-AXIS MOTOR CALCULATIONS:
-Mass of the base plate = 1.19*57.6 = 68.544gms
+Mass Calculations
 
-Mass of the side plates = 0.74*2=1.48gms
+Mass of acrylic base plate = 1.19 × 60 = 71.4 g
+Mass of side and support plates = 0.74 × 25 = 18.5 g
+Mass of DC motors (4 motors) = 4 × 120 = 480 g
+Mass of wheels (4 wheels) = 4 × 60 = 240 g
+Mass of battery = 350 g
+Mass of pump and spraying unit = 300 g
+Mass of controller, wiring and electronics = 160 g
 
-Mass of the threaded rod = 8.73*24.72=215gms
+Total mass of robot
+= 71.4 + 18.5 + 480 + 240 + 350 + 300 + 160
+= 1619.9 g ≈ 1.62 kg
 
-Mass of the plain rod = 8.03 * 23.55= 189 gms
+Total Weight
+𝑊=𝑚×𝑔=1.62×9.81=15.89𝑁
 
-Mass of motor base plate = 1.19 * 5.22= 6.21gms
+Frictional Force
 
-Mass of the spring holder = 1.19 * 160 = 19.04gms
+Coefficient of friction between rubber wheel and floor = 0.30
 
-Mass of the pen holder = 39.04 gms
+𝐹=𝜇×𝑊=0.30×15.89=4.77𝑁
 
-Total weight=538.31*10=5383.1 N
+Torque Required
 
-Coefficient of friction between the nut and the lead screw=0.13
+Radius of wheel = 3 cm = 0.03 m
 
-The net horizontal force=0.13*5383.1=699.80N BACK DRIVING TORQUE REQUIRED= 275N-mm
+𝑇=𝐹×𝑟=4.77×0.03=0.143 𝑁 ⁣− ⁣𝑚
+𝑇=0.143×100=14.3 𝑁 ⁣− ⁣𝑐𝑚
 
-TOTAL TORQUE(INCLUDING F.O.S=1.5)=275*1.5=413N-MM
+Applying factor of safety (FOS = 1.5):
+T REQUIRED=14.3×1.5=21.45 𝑁 ⁣− ⁣𝑐𝑚
 
-THEREFORE:-THE MOTOR SELECTED IS NEMA-17 STEPPER MOTOR WHICH PRODUCES A TORQUE OF 4.8KG-CM AND HAS CURRENT RATING OF 2.5A
+Motor Selection
 
-### Y-AXIS MOTOR CALCULATIONS:
-Mass of the base plate = 1.19*57.6 = 68.544gms
+The selected motor is a 60 RPM DC Geared Motor.
 
-Mass of the side plates = 0.74*2=1.48gms
+Typical torque of 60 RPM DC geared motor= 30 N-cm
 
-Mass of the threaded rod = 8.73*24.72=215gms
+Since 30𝑁 ⁣− ⁣𝑐𝑚>21.45 𝑁 ⁣− ⁣𝑐𝑚
 
-Mass of the plain rod = 8.03 * 23.55= 189 gms
+the motor provides sufficient torque to drive the robot smoothly even with load and uneven terrain.
 
-Mass of motor base plate = 1.19 * 5.22= 6.21gms
+Therefore
 
-Total weight=5325.1gms
-
-Coefficient of friction between the nut and the lead screw=0.13
-
-The net horizontal force=0.13*5325.1=692.263
-
-BACK DRIVING TORQUE REQUIRED= 250N-mm
-
-TOTAL TORQUE(INCLUDING F.O.S=1.5)=250*1.5=375N-MM
-
-THEREFORE:-THE MOTOR SELECTED IS NEMA-17 STEPPER MOTOR WHICH PRODUCES A TORQUE OF 4.8KG-CM AND HAS CURRENT RATING OF 2.5A
-### Z-AXIS MOTOR CALCULATIONS:
-TOTAL MASS TO BE LIFTED=58.08gms
-
-TOTAL FORCE=569.76N
-
-Torque=0.04N-m
-
-THEREFORE:-THE MOTOR SELECTED IS 9GM SERRVO MOTOR WHICH CAN PRODUCE A TORQUE OF 100GMS-CM HAS AA CURRENT RATING OF 650mA
+The selected motor is a 60 RPM DC Geared Motor which produces a torque of approximately 30 N-cm and is suitable for driving the Smart Agriculture Prototype Robot efficiently.
 ### ADAPTER CALCULATIONS:
 ADAPTER SELECTION:
 POWER VALUE=2 * 5 * 1.2=12V
